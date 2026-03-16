@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# STS / Eclipse
+.settings/
+.project
+.classpath
+.springBeans
+.apt_generated/
+.factorypath
+.vscode/
+
+.metadata
+
+Servers/
